@@ -5,8 +5,8 @@ title: Publications
 
 ## Peer-reviewed
 
-- Hugo Pages, Chusei Kiumi, Yuto Morohoshi, Bálint Koczor, Kosuke Mitarai, [Low-resource quantum energy gap estimation via randomization](https://doi.org/10.1103/mxgl-96mv), Physical Review Research **8**, null (2026)
-- Yuto Morohoshi, Hidetaka Manabe, Akimoto Nakayama, Kosuke Mitarai, [Learning functions of Hamiltonians with Hamiltonian Fourier features](https://doi.org/10.1103/4p8x-lk4r), Physical Review Letters **null**, null (2026)
+- Hugo Pages, Chusei Kiumi, Yuto Morohoshi, Bálint Koczor, Kosuke Mitarai, [Low-resource quantum energy gap estimation via randomization](https://doi.org/10.1103/mxgl-96mv), Physical Review Research **8** (2026)
+- Yuto Morohoshi, Hidetaka Manabe, Akimoto Nakayama, Kosuke Mitarai, [Learning functions of Hamiltonians with Hamiltonian Fourier features](https://doi.org/10.1103/4p8x-lk4r), Physical Review Letters (2026)
 - Keita Kanno, Masaya Kohda, Ryosuke Imai, Sho Koh, Kosuke Mitarai, Wataru Mizukami, Yuya O. Nakagawa, [Quantum-selected configuration interaction: Classical diagonalization of Hamiltonians in subspaces selected by quantum computers](https://doi.org/10.1103/dmn4-snfx), Physical Review Research **8**, 023268-1 (2026)
 - Leonardo Placidi, Ryuichiro Hataya, Toshio Mori, Koki Aoyama, Hayata Morisaki, Kosuke Mitarai, Keisuke Fujii, [MNISQ: A Large-Scale Quantum Circuit Dataset for Machine Learning in the NISQ Era](https://doi.org/10.1038/s41597-026-07493-9), Scientific Data **13**, 810 (2026)
 - Yuya Kawamata, Kosuke Mitarai, Keisuke Fujii, [Quasi Monte Carlo method for linear combination unitaries via classical postprocessing](https://doi.org/10.1103/nmky-mykb), Physical Review Research **8**, 023161-1 (2026)
@@ -28,7 +28,7 @@ title: Publications
 - Mitsuki Katsuda, Kosuke Mitarai, Keisuke Fujii, [Simulation and performance analysis of quantum error correction with a rotated surface code under a realistic noise model](https://doi.org/10.1103/physrevresearch.6.013024), Physical Review Research **6**, 013024 (2024)
 - Ken N. Okada, Keita Osaki, Kosuke Mitarai, Keisuke Fujii, [Classically optimized variational quantum eigensolver with applications to topological phases](https://doi.org/10.1103/physrevresearch.5.043217), Physical Review Research **5**, 043217 (2023)
 - Nozomu Kobayashi, Yoshiyuki Suimon, Koichi Miyamoto, Kosuke Mitarai, [The cross-sectional stock return predictions via quantum neural network and tensor network](https://doi.org/10.1007/s42484-023-00136-x), Quantum Machine Intelligence **5**, 46 (2023)
-- Shohei Beppu, Kosuke Mitarai, Toshio Mori, Noboru Yoshikane, Kazuhiro Saito, [Linear and Kerr nonlinear compensators by continuous-variable photonic quantum computing for digital coherent transmission systems](https://doi.org/10.1109/oecc56963.2023.10209763), 2023 Opto-Electronics and Communications Conference (OECC) **null**, 1 (2023)
+- Shohei Beppu, Kosuke Mitarai, Toshio Mori, Noboru Yoshikane, Kazuhiro Saito, [Linear and Kerr nonlinear compensators by continuous-variable photonic quantum computing for digital coherent transmission systems](https://doi.org/10.1109/oecc56963.2023.10209763), 2023 Opto-Electronics and Communications Conference (OECC), 1 (2023)
 - Kosuke Mitarai, Kiichiro Toyoizumi, Wataru Mizukami, [Perturbation theory with quantum signal processing](https://doi.org/10.22331/q-2023-05-12-1000), Quantum **7**, 1000 (2023)
 - Kentaro Heya, Ken M. Nakanishi, Kosuke Mitarai, Zhiguang Yan, Kun Zuo, Yasunari Suzuki, Takanori Sugiyama, Shuhei Tamate, Yutaka Tabuchi, Keisuke Fujii, Yasunobu Nakamura, [Subspace variational quantum simulator](https://doi.org/10.1103/physrevresearch.5.023078), Physical Review Research **5**, 023078 (2023)
 - Kenji Kubo, Koichi Miyamoto, Kosuke Mitarai, Keisuke Fujii, [Pricing Multi-asset Derivatives by Variational Quantum Algorithms](https://doi.org/10.1109/tqe.2023.3269525), IEEE Transactions on Quantum Engineering **4**, 1 (2023)
@@ -49,7 +49,7 @@ title: Publications
 - Yuto Takaki, Kosuke Mitarai, Makoto Negoro, Keisuke Fujii, Masahiro Kitagawa, [Learning temporal data with a variational quantum recurrent neural network](https://doi.org/10.1103/physreva.103.052414), Physical Review A **103**, 052414 (2021)
 - Kosuke Mitarai, Keisuke Fujii, [Constructing a virtual two-qubit gate by sampling single-qubit operations](https://doi.org/10.1088/1367-2630/abd7bc), New Journal of Physics **23**, 023021 (2021)
 - Kosuke Mitarai, Keisuke Fujii, [Overhead for simulating a non-local channel with local channels by quasiprobability sampling](https://doi.org/10.22331/q-2021-01-28-388), Quantum **5**, 388 (2021)
-- Makoto Negoro, Kosuke Mitarai, Kohei Nakajima, Keisuke Fujii, [Toward NMR Quantum Reservoir Computing](https://doi.org/10.1007/978-981-13-1687-6_19), Natural Computing Series **null**, 451 (2021)
+- Makoto Negoro, Kosuke Mitarai, Kohei Nakajima, Keisuke Fujii, [Toward NMR Quantum Reservoir Computing](https://doi.org/10.1007/978-981-13-1687-6_19), Natural Computing Series, 451 (2021)
 - Nobuyuki Yoshioka, Yuya O. Nakagawa, Kosuke Mitarai, Keisuke Fujii, [Variational quantum algorithm for nonequilibrium steady states](https://doi.org/10.1103/physrevresearch.2.043289), Physical Review Research **2**, 043289 (2020)
 - Wataru Mizukami, Kosuke Mitarai, Yuya O. Nakagawa, Takahiro Yamamoto, Tennin Yan, Yu-ya Ohnishi, [Orbital optimized unitary coupled cluster theory for quantum computer](https://doi.org/10.1103/physrevresearch.2.033421), Physical Review Research **2**, 033421 (2020)
 - Kosuke Mitarai, Ryo Okuhata, Jinichiro Chikada, Tatsuya Kaneko, Yuto Uematsu, Yuki Komatsubara, Takafumi Ishibe, Yoshiaki Nakamura, [An advanced 2ω method enabling thermal conductivity measurement for various sample thicknesses: From thin films to bulk materials](https://doi.org/10.1063/5.0007302), Journal of Applied Physics **128**, 015102 (2020)
@@ -63,21 +63,22 @@ title: Publications
 
 ## arXiv preprints
 
-- Keitaro Anai, Akimoto Nakayama, Shintaro Ooka, Hiroko Tomoda, Yuto Morohoshi, Yohji Chin, Shigehito Miki, Masahiro Yabuno, Hirotaka Terai, Peter van Loock, Kosuke Mitarai, Shuntaro Takeda, [Provably efficient experimental classification of quantum data with quantum kernels](https://arxiv.org/abs/arXiv:2610.39350), arXiv:2610.39350 (2026)
-- Yu Yamaoka, Weng Ian Chan, Kosuke Mitarai, [Representation Geometry and Inductive Biases in Quantum Classifiers across Classical Visual Benchmarks](https://arxiv.org/abs/arXiv:2610.17722), arXiv:2610.17722 (2026)
-- Masahiko Kamoshita, Kosuke Mitarai, [QSCI-CMP: Quantum-Selected Configuration Interaction with Chemically Motivated Preselection](https://arxiv.org/abs/arXiv:2608.05766), arXiv:2608.05766 (2026)
-- Kohei Numata, Wataru Mizukami, Kosuke Mitarai, Keisuke Fujii, Yutaka Imamura, [Quantum machine learning interatomic potential: Application of variational quantum algorithm](https://arxiv.org/abs/arXiv:2607.27841), arXiv:2607.27841 (2026)
-- Kenya Sakka, Wataru Mizukami, Kosuke Mitarai, [An LLM System for Autonomous Variational Quantum Circuit Design](https://arxiv.org/abs/arXiv:2606.13380), arXiv:2606.13380 (2026)
-- Daisuke Sakamoto, Soshun Naito, Yusei Mori, Kosuke Mitarai, [Efficient equivalence checking of Clifford-U circuits with shared single-qubit unitaries](https://arxiv.org/abs/arXiv:2603.12697), arXiv:2603.12697 (2026)
-- Ryosuke Kimura, Kosuke Mitarai, [Fisher information based lower bounds on the cost of quantum phase estimation](https://arxiv.org/abs/arXiv:2603.12706), arXiv:2603.12706 (2026)
-- Kenya Sakka, Kosuke Mitarai, Keisuke Fujii, [Automating quantum feature map design via large language models](https://arxiv.org/abs/arXiv:2504.07396), arXiv:2504.07396 (2025)
-- Hiroshi Yano, Masaya Kohda, Shoichiro Tsutsui, Ryosuke Imai, Keita Kanno, Kosuke Mitarai, Yuya O. Nakagawa, [Quantum expectation value estimation by doubling the number of qubits](https://arxiv.org/abs/arXiv:2412.14466), arXiv:2412.14466 (2024)
-- Hitomi Mori, Kosuke Mitarai, Keisuke Fujii, [Efficient state preparation for multivariate Monte Carlo simulation](https://arxiv.org/abs/arXiv:2409.07336), arXiv:2409.07336 (2024)
-- Akimoto Nakayama, Hayata Morisaki, Kosuke Mitarai, Hiroshi Ueda, Keisuke Fujii, [Explicit quantum surrogates for quantum kernel models](https://arxiv.org/abs/arXiv:2408.03000), arXiv:2408.03000 (2024)
-- Adam Siegel, Kosuke Mitarai, Keisuke Fujii, [Algorithmic error mitigation for quantum eigenvalues estimation](https://arxiv.org/abs/arXiv:2308.03879), arXiv:2308.03879 (2023)
-- Tsubasa Ichikawa, Hideaki Hakoshima, Koji Inui, Kosuke Ito, Ryo Matsuda, Kosuke Mitarai, Koichi Miyamoto, Wataru Mizukami, Kaoru Mizuta, Toshio Mori, Yuichiro Nakano, Akimoto Nakayama, Ken N. Okada, Takanori Sugimoto, Souichi Takahira, Nayuta Takemori, Satoyuki Tsukano, Hiroshi Ueda, Ryo Watanabe, Yuichiro Yoshida, Keisuke Fujii, [A comprehensive survey on quantum computer usage: How many qubits are employed for what purposes?](https://arxiv.org/abs/arXiv:2307.16130), arXiv:2307.16130 (2023)
-- Iori Takeda, Souichi Takahira, Kosuke Mitarai, Keisuke Fujii, [Quantum-inspired algorithm applied to extreme learning](https://arxiv.org/abs/arXiv:2209.12452), arXiv:2209.12452 (2022)
-- Makoto Negoro, Kosuke Mitarai, Keisuke Fujii, Kohei Nakajima, Masahiro Kitagawa, [Machine learning with controllable quantum dynamics of a nuclear spin ensemble in a solid](https://arxiv.org/abs/arXiv:1806.10910), arXiv:1806.10910 (2018)
+- Keitaro Anai, Akimoto Nakayama, Shintaro Ooka, Hiroko Tomoda, Yuto Morohoshi, Yohji Chin, Shigehito Miki, Masahiro Yabuno, Hirotaka Terai, Peter van Loock, Kosuke Mitarai, Shuntaro Takeda, [Provably efficient experimental classification of quantum data with quantum kernels](https://arxiv.org/abs/2610.39350), arXiv:2610.39350 (2026)
+- Yu Yamaoka, Weng Ian Chan, Kosuke Mitarai, [Representation Geometry and Inductive Biases in Quantum Classifiers across Classical Visual Benchmarks](https://arxiv.org/abs/2610.17722), arXiv:2610.17722 (2026)
+- Masahiko Kamoshita, Kosuke Mitarai, [QSCI-CMP: Quantum-Selected Configuration Interaction with Chemically Motivated Preselection](https://arxiv.org/abs/2608.05766), arXiv:2608.05766 (2026)
+- Kohei Numata, Wataru Mizukami, Kosuke Mitarai, Keisuke Fujii, Yutaka Imamura, [Quantum machine learning interatomic potential: Application of variational quantum algorithm](https://arxiv.org/abs/2607.27841), arXiv:2607.27841 (2026)
+- Kenya Sakka, Wataru Mizukami, Kosuke Mitarai, [An LLM System for Autonomous Variational Quantum Circuit Design](https://arxiv.org/abs/2606.13380), arXiv:2606.13380 (2026)
+- Hiromu Abe, Keita Kanno, Ryosuke Kimura, Masahiko Kamoshita, Kosuke Mitarai, [Evaluating higher-order product formulae for molecular ground-state energy estimation](https://arxiv.org/abs/2605.30967), arXiv:2605.30967 (2026)
+- Daisuke Sakamoto, Soshun Naito, Yusei Mori, Kosuke Mitarai, [Efficient equivalence checking of Clifford-U circuits with shared single-qubit unitaries](https://arxiv.org/abs/2603.12697), arXiv:2603.12697 (2026)
+- Ryosuke Kimura, Kosuke Mitarai, [Fisher information based lower bounds on the cost of quantum phase estimation](https://arxiv.org/abs/2603.12706), arXiv:2603.12706 (2026)
+- Kenya Sakka, Kosuke Mitarai, Keisuke Fujii, [Automating quantum feature map design via large language models](https://arxiv.org/abs/2504.07396), arXiv:2504.07396 (2025)
+- Hiroshi Yano, Masaya Kohda, Shoichiro Tsutsui, Ryosuke Imai, Keita Kanno, Kosuke Mitarai, Yuya O. Nakagawa, [Quantum expectation value estimation by doubling the number of qubits](https://arxiv.org/abs/2412.14466), arXiv:2412.14466 (2024)
+- Hitomi Mori, Kosuke Mitarai, Keisuke Fujii, [Efficient state preparation for multivariate Monte Carlo simulation](https://arxiv.org/abs/2409.07336), arXiv:2409.07336 (2024)
+- Akimoto Nakayama, Hayata Morisaki, Kosuke Mitarai, Hiroshi Ueda, Keisuke Fujii, [Explicit quantum surrogates for quantum kernel models](https://arxiv.org/abs/2408.03000), arXiv:2408.03000 (2024)
+- Adam Siegel, Kosuke Mitarai, Keisuke Fujii, [Algorithmic error mitigation for quantum eigenvalues estimation](https://arxiv.org/abs/2308.03879), arXiv:2308.03879 (2023)
+- Tsubasa Ichikawa, Hideaki Hakoshima, Koji Inui, Kosuke Ito, Ryo Matsuda, Kosuke Mitarai, Koichi Miyamoto, Wataru Mizukami, Kaoru Mizuta, Toshio Mori, Yuichiro Nakano, Akimoto Nakayama, Ken N. Okada, Takanori Sugimoto, Souichi Takahira, Nayuta Takemori, Satoyuki Tsukano, Hiroshi Ueda, Ryo Watanabe, Yuichiro Yoshida, Keisuke Fujii, [A comprehensive survey on quantum computer usage: How many qubits are employed for what purposes?](https://arxiv.org/abs/2307.16130), arXiv:2307.16130 (2023)
+- Iori Takeda, Souichi Takahira, Kosuke Mitarai, Keisuke Fujii, [Quantum-inspired algorithm applied to extreme learning](https://arxiv.org/abs/2209.12452), arXiv:2209.12452 (2022)
+- Makoto Negoro, Kosuke Mitarai, Keisuke Fujii, Kohei Nakajima, Masahiro Kitagawa, [Machine learning with controllable quantum dynamics of a nuclear spin ensemble in a solid](https://arxiv.org/abs/1806.10910), arXiv:1806.10910 (2018)
 
 ## 解説/総説
 
